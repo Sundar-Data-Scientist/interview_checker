@@ -1,0 +1,142 @@
+[
+    {
+        "question_number": 1,
+        "question": "Choose the word that is most nearly the SYNONYM of \"Ephemeral\":",
+        "options": {
+            "A": "Permanent",
+            "B": "Transient",
+            "C": "Eternal",
+            "D": "Durable"
+        },
+        "answer": {
+            "option": "B",
+            "text": "Transient"
+        }
+    },
+    {
+        "question_number": 2,
+        "question": "Choose the word that is most nearly the ANTONYM of \"Benevolent\":",
+        "options": {
+            "A": "Kind",
+            "B": "Generous",
+            "C": "Malevolent",
+            "D": "Friendly"
+        },
+        "answer": {
+            "option": "C",
+            "text": "Malevolent"
+        }
+    },
+    {
+        "question_number": 3,
+        "question": "Complete the sentence: The speaker’s _______ tone made the audience feel at ease during the presentation.",
+        "options": {
+            "A": "Strident",
+            "B": "Soothing",
+            "C": "Monotonous",
+            "D": "Arrogant"
+        },
+        "answer": {
+            "option": "B",
+            "text": "Soothing"
+        }
+    },
+    {
+        "question_number": 4,
+        "question": "Which word is closest in meaning to \"Pragmatic\" in the context of decision-making?",
+        "options": {
+            "A": "Idealistic",
+            "B": "Practical",
+            "C": "Emotional",
+            "D": "Impulsive"
+        },
+        "answer": {
+            "option": "B",
+            "text": "Practical"
+        }
+    },
+    {
+        "question_number": 5,
+        "question": "Identify the correctly spelled word:",
+        "options": {
+            "A": "Accomodate",
+            "B": "Accommodate",
+            "C": "Acommodate",
+            "D": "Accommadate"
+        },
+        "answer": {
+            "option": "B",
+            "text": "Accommodate"
+        }
+    },
+    {
+        "question_number": 6,
+        "question": "Reading Comprehension: Read the passage and answer the question.  \nPassage: The rise of remote work has transformed the modern workplace, offering flexibility but also challenges in collaboration. Many companies are adopting hybrid models to balance in-person and virtual interactions.  Question: What is one challenge mentioned in the passage?",
+        "options": {
+            "A": "Lack of flexibility",
+            "B": "Collaboration difficulties",
+            "C": "Reduced productivity",
+            "D": "Higher costs"
+        },
+        "answer": {
+            "option": "B",
+            "text": "Collaboration difficulties"
+        }
+    },
+    {
+        "question_number": 7,
+        "question": "Choose the word that best completes the analogy: Big is to small as tall is to _______.",
+        "options": {
+            "A": "Short",
+            "B": "Large",
+            "C": "Wide",
+            "D": "High"
+        },
+        "answer": {
+            "option": "A",
+            "text": "Short"
+        }
+    },
+    {
+        "question_number": 8,
+        "question": "Which sentence is grammatically correct?",
+        "options": {
+            "A": "Me and him went to the store.",
+            "B": "He and I",
+            "C": "Him and I went to the store.",
+            "D": "He and me went to the store."
+        },
+        "answer": {
+            "option": "B",
+            "text": "He and I"
+        }
+    },
+    {
+        "question_number": 9,
+        "question": "Choose the word that best fits in the blank: The politician’s decision to ignore the scientific evidence was widely criticized as _______.",
+        "options": {
+            "A": "Astute",
+            "B": "Irrational",
+            "C": "Prudent",
+            "D": "Meticulous"
+        },
+        "answer": {
+            "option": "B",
+            "text": "Irrational"
+        }
+    },
+    {
+        "question_number": 10,
+        "question": "Which phrase is an idiom meaning to reveal a secret?",
+        "options": {
+            "A": "Spill the beans",
+            "B": "Beat around the bush",
+            "C": "Kick the bucket",
+            "D": "Break the ice"
+        },
+        "answer": {
+            "option": "A",
+            "text": "Spill the beans"
+        }
+    }
+]

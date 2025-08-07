@@ -1,0 +1,13 @@
+{
+    "data": [
+        {
+            "title": "aptitude",
+            "paragraphs": [
+                {
+                    "context": "Tell Me About Yourself\nWhy Do You Want to Work for Our Company?\nWhat Are Your Greatest Strengths?\nWhat Are Your Weaknesses?\nWhere Do You See Yourself in 5 Years?\nDescribe a Time When You Had a Conflict at Work and How You\nResolved It?\nCan You Tell Me About a Time When You Failed and What You\nLearned From It?\nWhat Are Your Salary Expectations?\nHow Do You Handle Stress or Pressure?\nDo You Have Any Questions for Us?\nHow Would You Handle a Situation Where You Disagree with\nCompany Policy?\nTell Me About a Time You Had to Adapt to a Significant Change at\nWork?\nHow Do You Balance the Needs of Employees with the Needs of\nManagement?\n\n",
+                    "qas": []
+                }
+            ]
+        }
+    ]
+}
